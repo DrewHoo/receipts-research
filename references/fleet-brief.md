@@ -38,6 +38,14 @@ VERIFY IN-LOOP
 WORKING RULES
   Namespace scratch files under scratch/<your-slice>/.
   Rejections and uncertainty are useful. Don't guess.
+  When one opened page or table holds multiple records, inventory it before
+  leaving. Return the assigned facts first. For every other relevant record
+  on it, preserve the identity, date, fields and readable values with its own
+  short quote, URL and page/column. Use rows only where the assignment accepts
+  them; file the rest as individually receipted leads. Distinguish a mere
+  mention from a measured value. At the time or access limit give the exact
+  place and records left for the next reader. This does not authorize fetching
+  the rest of the archive.
 
 RETURN
   The schema below, as JSON, nothing else.
@@ -100,4 +108,7 @@ type generalizes. The `tried` section is the main output.
 The merge script, not the agent, decides what enters the data: it dedupes
 against existing rows (skip on agreement, fail on a score disagreement), drops
 rows below the grade cutoff, files leads, and prints what it skipped and why.
-Then run `check-receipts.mjs` on the committed pages yourself.
+Then run `check-receipts.mjs` on the committed pages yourself. Review receipted
+leads against the destination dataset before counting them. A second clipping
+from the same wire can confirm what was printed without adding another event
+or independent scorer.

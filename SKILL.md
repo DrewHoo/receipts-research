@@ -54,7 +54,7 @@ holds the incidents the rules cite.
 | `references/claims.md` | Deciding how a row, its evidence, a rule, or a correction is stored. Start here. |
 | `references/audit.md` | Writing the checks: the quote gate, coverage report, floors, known-answer gates, dispute rules. |
 | `references/research-ops.md` | Agents are about to search for data: feasibility, source traps, batching, cost, assets. |
-| `references/fleet-brief.md` | Writing a prompt for a research or verification agent; the return schema it must honor. |
+| `references/fleet-brief.md` | Writing a research or verification brief, including how to keep other records found on the same page without counting them as answers to the assigned question. |
 | `references/stack.md` | Using the static-site build pattern: file layout, apply order, how the app reads and publishes. One implementation, labeled as such. |
 | `references/cases.md` | A rule cites `(cases: slug)` and you want the incident behind it. |
 | `scripts/check-receipts.mjs` | Run against any JSON carrying `receipts`; exits 1 on a quote its page does not contain. |
