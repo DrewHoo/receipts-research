@@ -2,8 +2,7 @@
 
 Agents gather; scripts decide. This file is about the gathering: scoping the
 question, finding out whether the data can be had, knowing how bulk sources
-lie, and running a fleet without wasting the wall clock. The brief an agent
-receives, and the shape it must return, are in `fleet-brief.md`.
+lie, and running a fleet without wasting the wall clock. Use the **write-research-briefs** skill to turn the findings into the next assignments.
 
 ## Scope the question before anyone searches
 

@@ -22,7 +22,7 @@ The skill is designed declaratively, so that you can bring your own research met
 | [`references/claims.md`](references/claims.md) | The receipt object, evidence grades, versioned rule files, and corrections as a layer over untouched sources. Start here. |
 | [`references/audit.md`](references/audit.md) | The quote gate, coverage reports, floors, known-answer gates, and dispute rules. |
 | [`references/research-ops.md`](references/research-ops.md) | Scoping, probing a source before harvesting it, how bulk sources lie, and running a fleet. |
-| [`references/fleet-brief.md`](references/fleet-brief.md) | A brief template for research and verification agents, and the return schema they have to honor. |
+| [Write research briefs](https://github.com/DrewHoo/write-research-briefs) | Choose the next research question and write the assignment, including what to keep from the rest of an opened source. |
 | [`references/stack.md`](references/stack.md) | One opinion on persisting and publishing it as a build-time static site. A Postgres app can ignore this one. |
 | [`references/cases.md`](references/cases.md) | The real incidents the rules cite, so you can see why a rule exists. |
 | [`scripts/check-receipts.mjs`](scripts/check-receipts.mjs) | The hallucination gate. |
